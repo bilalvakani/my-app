@@ -1,103 +1,160 @@
 import Image from "next/image";
+import { FaGlobe, FaLock, FaUsers, FaRobot } from "react-icons/fa";
+import { FaShieldAlt, FaMobileAlt, FaThLarge, FaChartLine, FaCheckCircle } from "react-icons/fa";
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
+     <div className="text-gray-800">
+      {/* Hero Section */}
+      <section className="relative h-[60vh] flex items-center justify-center text-center text-white">
         <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
+          src="/hero.jpg"
+          alt="Marketplace"
+          fill
+          className="object-cover brightness-50"
         />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              app/page.js
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+        <div className="relative z-10">
+          <h1 className="text-4xl md:text-6xl font-bold">About Us – Ma3rood</h1>
+          <p className="mt-3 text-lg md:text-xl">Your Marketplace. Your Kingdom.</p>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+      </section>
+
+      {/* Intro Section */}
+      <section className="container mx-auto px-6 py-16 grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h2 className="text-3xl font-bold mb-4">Who We Are</h2>
+          <p className="leading-relaxed">
+            Ma3rood is Saudi Arabia’s modern, mobile-first marketplace designed
+            to connect buyers and sellers with ease, trust, and efficiency.
+            Whether you’re searching for a family car, a new home, a job
+            opportunity, or unique household items, Ma3rood brings it all
+            together in one simple, secure platform.
+          </p>
+          <p className="mt-4 leading-relaxed">
+            We go beyond just listings — we empower individuals, businesses,
+            and communities to trade smarter, faster, and with confidence.
+          </p>
+        </div>
+        <div className="flex justify-center">
           <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
+          src="/hero.jpg"
+            alt="Ma3rood App"
+            width={400}
+            height={400}
+            className="rounded-xl shadow-lg"
           />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+        </div>
+      </section>
+
+      {/* Mission Section */}
+      <section className="bg-gray-100 py-16 text-center">
+        <h2 className="text-3xl font-bold mb-6">Our Mission</h2>
+        <p className="max-w-3xl mx-auto leading-relaxed">
+          To create Saudi Arabia’s most trusted and user-friendly online
+          marketplace — making buying and selling effortless for everyone,
+          from first-time users to seasoned traders.
+        </p>
+      </section>
+
+      {/* What We Offer */}
+      <section className="container mx-auto px-6 py-16">
+        <h2 className="text-3xl font-bold text-center mb-12">What We Offer</h2>
+        <div className="grid md:grid-cols-4 gap-8">
+          <div className="bg-white p-6 rounded-2xl shadow hover:shadow-lg text-center">
+            <FaThLarge className="text-blue-600 text-4xl mx-auto mb-4" />
+            <h3 className="font-semibold text-lg mb-2">Comprehensive Categories</h3>
+            <p className="text-sm">From cars and homes to jobs, services, and more.</p>
+          </div>
+          <div className="bg-white p-6 rounded-2xl shadow hover:shadow-lg text-center">
+            <FaShieldAlt className="text-blue-600 text-4xl mx-auto mb-4" />
+            <h3 className="font-semibold text-lg mb-2">Trusted Connections</h3>
+            <p className="text-sm">Secure messaging & verification for safe trading.</p>
+          </div>
+          <div className="bg-white p-6 rounded-2xl shadow hover:shadow-lg text-center">
+            <FaChartLine className="text-blue-600 text-4xl mx-auto mb-4" />
+            <h3 className="font-semibold text-lg mb-2">Powerful Seller Tools</h3>
+            <p className="text-sm">Manage listings, chat with buyers & track deals.</p>
+          </div>
+          <div className="bg-white p-6 rounded-2xl shadow hover:shadow-lg text-center">
+            <FaMobileAlt className="text-blue-600 text-4xl mx-auto mb-4" />
+            <h3 className="font-semibold text-lg mb-2">Mobile-First Experience</h3>
+            <p className="text-sm">Clean, responsive, and built for today’s users.</p>
+          </div>
+        </div>
+      </section>
+
+      {/* Why Ma3rood */}
+   {/* Why Ma3rood */}
+<section className="bg-gray-50 py-16"> 
+  <div className="container mx-auto px-6">
+    <h2 className="text-3xl font-bold text-center mb-12">Why Ma3rood?</h2>
+    <div className="grid md:grid-cols-2 gap-10 items-start">
+      
+      <div className="bg-white p-6 rounded-2xl shadow hover:shadow-lg">
+        <FaGlobe className="text-green-600 text-3xl mb-3" />
+        <h3 className="font-semibold text-xl mb-2">Local Expertise</h3>
+        <p className="text-gray-600">
+          100% focused on the Saudi market. Every feature is tailored to the unique
+          buying and selling habits of people in the Kingdom.
+        </p>
+      </div>
+
+      <div className="bg-white p-6 rounded-2xl shadow hover:shadow-lg">
+        <FaLock className="text-green-600 text-3xl mb-3" />
+        <h3 className="font-semibold text-xl mb-2">Secure Trading</h3>
+        <p className="text-gray-600">
+          Advanced security, safe messaging, and verification systems protect
+          every transaction so you can trade with confidence.
+        </p>
+      </div>
+
+      <div className="bg-white p-6 rounded-2xl shadow hover:shadow-lg">
+        <FaUsers className="text-green-600 text-3xl mb-3" />
+        <h3 className="font-semibold text-xl mb-2">Community-Driven</h3>
+        <p className="text-gray-600">
+          Empowering individuals, families, and SMEs across Saudi Arabia to
+          connect, grow, and thrive together through trade.
+        </p>
+      </div>
+
+      <div className="bg-white p-6 rounded-2xl shadow hover:shadow-lg">
+        <FaRobot className="text-green-600 text-3xl mb-3" />
+        <h3 className="font-semibold text-xl mb-2">AI-Enhanced Experience</h3>
+        <p className="text-gray-600">
+          Smart search, intelligent recommendations, and fraud detection tools
+          make your journey smoother and safer.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+      {/* Vision */}
+      <section className="relative h-[50vh] flex items-center justify-center text-white text-center">
+        <Image
+          src="/hero.jpg"
+          alt="Vision"
+          fill
+          className="object-cover brightness-50"
+        />
+        <div className="relative z-10 max-w-3xl">
+          <h2 className="text-3xl md:text-4xl font-bold mb-4">Our Vision</h2>
+          <p className="text-lg">
+            To become the Kingdom’s most trusted and widely used online
+            marketplace, where millions of Saudis and residents connect daily.
+          </p>
+        </div>
+      </section>
+
+      {/* Closing */}
+      <section className="py-12 text-center">
+        <blockquote className="text-xl italic font-medium max-w-3xl mx-auto">
+          “At Ma3rood, we’re not just building a platform — we’re building a
+          trusted trade community for the Kingdom.”
+        </blockquote>
+      </section>
     </div>
   );
 }
